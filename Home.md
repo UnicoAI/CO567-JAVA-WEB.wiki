@@ -3,19 +3,35 @@ Welcome to the CO567-JAVA-WEB wiki!
 ### Java application with front end implementation that allow users to see all events and book a seat, pay and print tickets.
 ### Application support user log in. 
 Credentials: USER ROLE:  user, password ---- ADMIN ROLE:  admin,password ---
+### Video Testing
 
-## Initial Prototype
+[Java Events Web Application- 12/7/2023, 3:12:22 PM](https://youtu.be/iAhVEImZm10?si=59pV5j8pZRaBQE0a)
 
-![cf3560e39ead4aef02b76add5a41081e0e6a1872](https://github.com/UnicoAI/CO567-JAVA-WEB/assets/102974083/5e298253-be91-4dce-9b52-9240ec0b3a98)
-![Uploading d9
-![baa976c6a9613693ce431dd32158a98c00df6f4f](https://github.com/UnicoAI/CO567-JAVA-WEB/assets/102974083/3a4d278b-f08a-45f4-b638-db8ceb79d43d)
-![7806e218bbe025be94586d22a1ca57752a4184d7](https://github.com/UnicoAI/CO567-JAVA-WEB/assets/102974083/df74ecf3-ac93-4e7e-bcdf-ab6a5301e74c)
+## Final Project 
 
-![c4acc222d75ff7142e89f34801694033349c36df](https://github.com/UnicoAI/CO567-JAVA-WEB/assets/102974083/ae42f0e2-d4ca-4fba-a9a2-45bdea3e9f7e)
-![WhatsApp Image 2023-12-05 at 16 11 50_3b625e85](https://github.com/UnicoAI/CO567-JAVA-WEB/assets/102974083/35a69c54-8363-48bc-8446-c1b052df8911)
-![5e0ad672b1bff9afa4370feb39dc9596bce7f568](https://github.com/UnicoAI/CO567-JAVA-WEB/assets/102974083/2961640a-c5fb-4d97-85a4-f05f3a1b40cd)
-![01952de405662ce81f344add80b33ea6c0b96617](https://github.com/UnicoAI/CO567-JAVA-WEB/assets/102974083/e37aebc3-0cde-4bf5-bd59-5a199e215976)
-b0b3f3b4c879637
-![da3db865a8c61c6ca2da949c0053d8cf3dd24609](https://github.com/UnicoAI/CO567-JAVA-WEB/assets/102974083/b9d9f5c3-e0f2-4578-8a41-c061e3cc7d51)
-d59edafcf1187b83cd03796.jpg…]()
+### Landing Page
+
+<img width="949" alt="Screenshot 2023-12-07 153238" src="https://github.com/UnicoAI/CO567-JAVA-WEB/assets/102974083/4011e69c-d481-418d-87d0-3e2944c1deb2">
+### Log in
+<img width="941" alt="login" src="https://github.com/UnicoAI/CO567-JAVA-WEB/assets/102974083/954567db-4fd8-4e32-8b96-17c92ca160c5">
+
+### Registration
+
+<img width="826" alt="registration" src="https://github.com/UnicoAI/CO567-JAVA-WEB/assets/102974083/87c311a5-3199-46f6-be40-484f37102a9e">
+
+### Booking - display list of events
+<img width="943" alt="list events" src="https://github.com/UnicoAI/CO567-JAVA-WEB/assets/102974083/57beae73-3a31-449a-88da-b1d067e11756">
+### Booking - display seats and select seats
+<img width="949" alt="book seats" src="https://github.com/UnicoAI/CO567-JAVA-WEB/assets/102974083/4b28742e-0ab5-4cec-8b43-28a49203a852">
+### Payment 
+<img width="947" alt="payment" src="https://github.com/UnicoAI/CO567-JAVA-WEB/assets/102974083/701758cf-f620-4343-87d0-985f79d5a507">
+### Tickets- Display Tickets
+<img width="934" alt="displaytickets" src="https://github.com/UnicoAI/CO567-JAVA-WEB/assets/102974083/f6fe032b-d463-4cd3-8b90-ca6044e92109">
+### Tickets: Print Tickets
+<img width="943" alt="print tickets" src="https://github.com/UnicoAI/CO567-JAVA-WEB/assets/102974083/ea2a5cd9-75d4-4d51-a19b-8a149a3fa042">
+### Testing
+<img width="923" alt="test3" src="https://github.com/UnicoAI/CO567-JAVA-WEB/assets/102974083/f521fc7d-bdb9-4744-a5bb-bde6d0876881">
+<img width="920" alt="testing1" src="https://github.com/UnicoAI/CO567-JAVA-WEB/assets/102974083/267b29cb-fb2b-4eed-ba3a-a846f3671c5c">
+<img width="227" alt="test2" src="https://github.com/UnicoAI/CO567-JAVA-WEB/assets/102974083/e42fef8a-a4ac-4a9a-a945-1ec8faf56ed2">
+
 
